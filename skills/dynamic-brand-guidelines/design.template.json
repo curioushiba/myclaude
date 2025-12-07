@@ -1,0 +1,725 @@
+{
+  "appName": "YOUR_APP_NAME",
+  "version": "1.0",
+  "lastUpdated": "YYYY-MM-DD",
+  "designPhilosophy": {
+    "summary": "Describe your brand's visual identity in 2-3 sentences. What feeling should users have? What inspirations guide your design?",
+    "coreIdentity": [
+      "First identity pillar - e.g., 'Modern professionalism'",
+      "Second identity pillar - e.g., 'Approachable warmth'",
+      "Third identity pillar - e.g., 'Data-driven clarity'",
+      "Fourth identity pillar - e.g., 'Trustworthy reliability'"
+    ],
+    "designPrinciples": [
+      {
+        "name": "Principle Name",
+        "description": "Explain how this principle guides design decisions. What should UI elements do or avoid?"
+      },
+      {
+        "name": "Second Principle",
+        "description": "Another guiding principle for your design system."
+      },
+      {
+        "name": "Third Principle",
+        "description": "A third principle that shapes visual and interaction decisions."
+      }
+    ]
+  },
+
+  "colorSystem": {
+    "foundation": {
+      "background": {
+        "primary": {
+          "value": "#FFFFFF",
+          "usage": "Main app background"
+        },
+        "secondary": {
+          "value": "#F8F9FA",
+          "usage": "Card backgrounds, elevated surfaces"
+        },
+        "tertiary": {
+          "value": "#F1F3F4",
+          "usage": "Subtle section differentiation"
+        }
+      },
+      "foreground": {
+        "primary": {
+          "value": "#1A1A1A",
+          "usage": "Headlines, primary text, high emphasis"
+        },
+        "secondary": {
+          "value": "#5F6368",
+          "usage": "Supporting text, metadata"
+        },
+        "tertiary": {
+          "value": "#9AA0A6",
+          "usage": "Placeholder text, disabled states"
+        }
+      }
+    },
+    "accent": {
+      "primary": {
+        "value": "#0066CC",
+        "name": "Brand Blue",
+        "usage": "Primary CTAs, active states, key highlights"
+      },
+      "primaryLight": {
+        "value": "#E6F0FA",
+        "usage": "Badge backgrounds, accent tints"
+      },
+      "secondary": {
+        "value": "#00A67E",
+        "name": "Success Green",
+        "usage": "Secondary emphasis, decorative accents"
+      }
+    },
+    "semantic": {
+      "border": {
+        "subtle": "#E8EAED",
+        "medium": "#DADCE0",
+        "strong": "#BDC1C6"
+      },
+      "shadow": {
+        "color": "rgba(0, 0, 0, 0.08)",
+        "usage": "Card elevation, floating elements"
+      },
+      "success": "#00A67E",
+      "warning": "#F9AB00",
+      "error": "#D93025",
+      "info": "#4285F4"
+    },
+    "applicationRules": [
+      "Describe color usage rule 1 - e.g., 'Never use pure black for text'",
+      "Describe color usage rule 2 - e.g., 'Reserve accent for primary actions only'",
+      "Describe color usage rule 3 - e.g., 'Maintain WCAG AA contrast ratios'",
+      "Describe color usage rule 4 - e.g., 'Use semantic colors consistently'"
+    ]
+  },
+
+  "typography": {
+    "fontFamilies": {
+      "display": {
+        "family": "Inter",
+        "fallback": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+        "usage": "App name, section headers, hero text",
+        "character": "Describe the font personality"
+      },
+      "body": {
+        "family": "Inter",
+        "fallback": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+        "usage": "All body text, UI labels, metadata"
+      },
+      "mono": {
+        "family": "JetBrains Mono",
+        "fallback": "'Menlo', 'Consolas', monospace",
+        "usage": "Code, timestamps, numerical data"
+      }
+    },
+    "scale": {
+      "displayXL": {
+        "size": "48px",
+        "lineHeight": "1.1",
+        "weight": "700",
+        "letterSpacing": "-0.02em",
+        "usage": "Hero headlines, primary page titles"
+      },
+      "displayL": {
+        "size": "36px",
+        "lineHeight": "1.2",
+        "weight": "600",
+        "letterSpacing": "-0.01em",
+        "usage": "Section titles, modal headers"
+      },
+      "displayM": {
+        "size": "28px",
+        "lineHeight": "1.25",
+        "weight": "600",
+        "letterSpacing": "0",
+        "usage": "Subsection headers, card titles"
+      },
+      "headingL": {
+        "size": "20px",
+        "lineHeight": "1.3",
+        "weight": "600",
+        "letterSpacing": "0",
+        "usage": "Component headers, list section titles"
+      },
+      "headingM": {
+        "size": "17px",
+        "lineHeight": "1.35",
+        "weight": "600",
+        "letterSpacing": "0",
+        "usage": "Item titles, form labels"
+      },
+      "body": {
+        "size": "15px",
+        "lineHeight": "1.5",
+        "weight": "400",
+        "usage": "Primary body text, descriptions"
+      },
+      "bodySmall": {
+        "size": "13px",
+        "lineHeight": "1.4",
+        "weight": "400",
+        "usage": "Metadata, secondary info, captions"
+      },
+      "caption": {
+        "size": "11px",
+        "lineHeight": "1.3",
+        "weight": "500",
+        "letterSpacing": "0.02em",
+        "usage": "Labels, helper text, timestamps"
+      },
+      "micro": {
+        "size": "10px",
+        "lineHeight": "1.2",
+        "weight": "500",
+        "letterSpacing": "0.05em",
+        "textTransform": "uppercase",
+        "usage": "Category labels, status indicators"
+      }
+    },
+    "stylization": {
+      "appName": {
+        "description": "How the app name should be styled",
+        "treatment": "Describe font weight, spacing, color treatment"
+      },
+      "numbers": {
+        "description": "Special treatment for numerical displays if any",
+        "treatment": "Describe any special number styling"
+      }
+    }
+  },
+
+  "spacing": {
+    "baseUnit": 4,
+    "scale": {
+      "xxs": "4px",
+      "xs": "8px",
+      "sm": "12px",
+      "md": "16px",
+      "lg": "20px",
+      "xl": "24px",
+      "xxl": "32px",
+      "xxxl": "40px",
+      "huge": "48px"
+    },
+    "layout": {
+      "screenPadding": {
+        "horizontal": "16px",
+        "top": "16px"
+      },
+      "sectionSpacing": "32px",
+      "cardPadding": "16px",
+      "listItemPadding": {
+        "vertical": "12px",
+        "horizontal": "16px"
+      },
+      "componentGap": "12px"
+    },
+    "principles": [
+      "Spacing principle 1 - e.g., 'Use generous whitespace'",
+      "Spacing principle 2 - e.g., 'Maintain consistent padding'",
+      "Spacing principle 3 - e.g., 'Group related elements tightly'",
+      "Spacing principle 4 - e.g., 'Separate distinct sections clearly'"
+    ]
+  },
+
+  "shapes": {
+    "borderRadius": {
+      "none": "0px",
+      "sm": "4px",
+      "md": "8px",
+      "lg": "12px",
+      "xl": "16px",
+      "full": "9999px"
+    },
+    "containers": {
+      "card": {
+        "borderRadius": "lg",
+        "usage": "Content cards, modal sheets"
+      },
+      "button": {
+        "borderRadius": "md",
+        "usage": "Action buttons"
+      },
+      "badge": {
+        "borderRadius": "full",
+        "usage": "Pills, tags, badges"
+      },
+      "input": {
+        "borderRadius": "md",
+        "usage": "Form inputs, search fields"
+      },
+      "avatar": {
+        "shape": "circle",
+        "usage": "User avatars, profile images"
+      }
+    },
+    "imageContainers": {
+      "rationale": "Describe your brand's approach to image containers - rectangular, rounded, circular, etc.",
+      "sizes": {
+        "hero": "240px",
+        "featured": "180px",
+        "thumbnail": "80px",
+        "avatar": "48px"
+      }
+    }
+  },
+
+  "shadows": {
+    "none": "none",
+    "subtle": "0 1px 2px rgba(0, 0, 0, 0.04)",
+    "soft": "0 2px 8px rgba(0, 0, 0, 0.08)",
+    "medium": "0 4px 16px rgba(0, 0, 0, 0.12)",
+    "elevated": "0 8px 24px rgba(0, 0, 0, 0.16)",
+    "usage": {
+      "cards": "soft",
+      "modals": "elevated",
+      "buttons": "subtle",
+      "dropdowns": "medium",
+      "navigation": "soft"
+    }
+  },
+
+  "components": {
+    "navigation": {
+      "header": {
+        "layout": "flex between",
+        "height": "56px",
+        "background": "transparent",
+        "appName": {
+          "font": "displayL",
+          "color": "foreground.primary"
+        },
+        "subtitle": {
+          "font": "caption",
+          "color": "foreground.secondary"
+        }
+      },
+      "tabBar": {
+        "height": "64px",
+        "background": "background.secondary",
+        "shadow": "soft",
+        "itemCount": 4,
+        "items": ["Home", "Search", "Notifications", "Profile"],
+        "iconSize": "24px",
+        "labelFont": "caption",
+        "activeColor": "accent.primary",
+        "inactiveColor": "foreground.tertiary"
+      },
+      "sidebar": {
+        "width": "280px",
+        "background": "background.secondary",
+        "itemPadding": "12px 16px"
+      }
+    },
+
+    "buttons": {
+      "primary": {
+        "background": "accent.primary",
+        "textColor": "#FFFFFF",
+        "font": "body, weight 500",
+        "padding": "12px 24px",
+        "borderRadius": "md",
+        "minWidth": "80px"
+      },
+      "secondary": {
+        "background": "transparent",
+        "textColor": "foreground.primary",
+        "border": "1px solid border.medium",
+        "font": "body, weight 500",
+        "padding": "12px 24px",
+        "borderRadius": "md"
+      },
+      "ghost": {
+        "background": "transparent",
+        "textColor": "foreground.primary",
+        "font": "body, weight 500",
+        "padding": "12px 16px"
+      },
+      "danger": {
+        "background": "semantic.error",
+        "textColor": "#FFFFFF",
+        "font": "body, weight 500",
+        "padding": "12px 24px",
+        "borderRadius": "md"
+      },
+      "iconButton": {
+        "size": "44px",
+        "iconSize": "20px",
+        "background": "transparent"
+      },
+      "states": {
+        "hover": "opacity 0.9",
+        "pressed": "scale 0.98",
+        "disabled": "opacity 0.5"
+      }
+    },
+
+    "badges": {
+      "default": {
+        "background": "accent.primaryLight",
+        "textColor": "accent.primary",
+        "font": "caption, weight 500",
+        "padding": "4px 8px",
+        "borderRadius": "full"
+      },
+      "premium": {
+        "background": "accent.primary",
+        "textColor": "#FFFFFF",
+        "font": "caption, weight 600",
+        "padding": "6px 12px",
+        "borderRadius": "full"
+      },
+      "status": {
+        "success": {
+          "background": "#E6F4EA",
+          "textColor": "semantic.success"
+        },
+        "warning": {
+          "background": "#FEF7E0",
+          "textColor": "semantic.warning"
+        },
+        "error": {
+          "background": "#FCE8E6",
+          "textColor": "semantic.error"
+        }
+      }
+    },
+
+    "inputs": {
+      "textField": {
+        "height": "48px",
+        "padding": "0 16px",
+        "background": "background.secondary",
+        "border": "1px solid border.subtle",
+        "borderRadius": "md",
+        "font": "body",
+        "placeholder": {
+          "color": "foreground.tertiary"
+        },
+        "focused": {
+          "border": "2px solid accent.primary",
+          "shadow": "0 0 0 3px accent.primaryLight"
+        },
+        "error": {
+          "border": "1px solid semantic.error"
+        }
+      },
+      "select": {
+        "height": "48px",
+        "padding": "0 16px",
+        "background": "background.secondary",
+        "border": "1px solid border.subtle",
+        "borderRadius": "md"
+      },
+      "checkbox": {
+        "size": "20px",
+        "borderRadius": "sm",
+        "border": "2px solid border.medium",
+        "checkedBackground": "accent.primary"
+      },
+      "toggle": {
+        "width": "44px",
+        "height": "24px",
+        "background": "border.medium",
+        "activeBackground": "accent.primary"
+      }
+    },
+
+    "cards": {
+      "default": {
+        "background": "background.secondary",
+        "borderRadius": "lg",
+        "padding": "16px",
+        "shadow": "soft",
+        "border": "none"
+      },
+      "outlined": {
+        "background": "background.secondary",
+        "borderRadius": "lg",
+        "padding": "16px",
+        "shadow": "none",
+        "border": "1px solid border.subtle"
+      },
+      "elevated": {
+        "background": "background.secondary",
+        "borderRadius": "lg",
+        "padding": "16px",
+        "shadow": "medium",
+        "border": "none"
+      }
+    },
+
+    "lists": {
+      "item": {
+        "padding": "12px 16px",
+        "minHeight": "48px",
+        "divider": {
+          "color": "border.subtle",
+          "style": "1px solid"
+        }
+      },
+      "avatar": {
+        "size": "40px",
+        "marginRight": "12px"
+      }
+    },
+
+    "modals": {
+      "overlay": {
+        "background": "rgba(0, 0, 0, 0.5)"
+      },
+      "container": {
+        "background": "background.secondary",
+        "borderRadius": "xl",
+        "padding": "24px",
+        "shadow": "elevated",
+        "maxWidth": "480px"
+      },
+      "header": {
+        "font": "headingL",
+        "marginBottom": "16px"
+      }
+    },
+
+    "emptyStates": {
+      "illustration": {
+        "style": "Describe illustration style - minimal line art, etc.",
+        "maxHeight": "200px"
+      },
+      "text": {
+        "headline": {
+          "font": "headingM",
+          "color": "foreground.primary"
+        },
+        "body": {
+          "font": "body",
+          "color": "foreground.secondary",
+          "maxWidth": "280px"
+        }
+      },
+      "layout": "centered vertical stack",
+      "spacing": "24px"
+    },
+
+    "tables": {
+      "header": {
+        "background": "background.tertiary",
+        "font": "caption, weight 600",
+        "padding": "12px 16px",
+        "textTransform": "uppercase"
+      },
+      "row": {
+        "padding": "12px 16px",
+        "border": "1px solid border.subtle"
+      },
+      "hover": {
+        "background": "background.tertiary"
+      }
+    }
+  },
+
+  "screens": {
+    "_comment": "Define your app's main screens and their layouts",
+    "home": {
+      "variants": [
+        {
+          "name": "Default",
+          "description": "Main home screen with featured content"
+        },
+        {
+          "name": "Empty",
+          "description": "Empty state for new users"
+        }
+      ],
+      "layout": {
+        "header": "Navigation header",
+        "content": "Main content area",
+        "footer": "Tab bar or footer"
+      }
+    },
+    "list": {
+      "variants": [
+        {
+          "name": "Default",
+          "description": "List view with items"
+        },
+        {
+          "name": "Empty",
+          "description": "Empty state"
+        }
+      ],
+      "layout": {
+        "header": "Screen title + actions",
+        "filters": "Optional filter bar",
+        "content": "Scrollable list"
+      }
+    },
+    "detail": {
+      "variants": [
+        {
+          "name": "Default",
+          "description": "Detail view for an item"
+        }
+      ],
+      "layout": {
+        "header": "Back button + title",
+        "hero": "Featured image or content",
+        "body": "Detail information",
+        "actions": "Action buttons"
+      }
+    }
+  },
+
+  "animations": {
+    "principles": [
+      "Animation principle 1 - e.g., 'Subtle and purposeful'",
+      "Animation principle 2 - e.g., 'Fast enough to feel responsive'",
+      "Animation principle 3 - e.g., 'Use ease-out for natural deceleration'",
+      "Animation principle 4 - e.g., 'Maintain context during transitions'"
+    ],
+    "specifications": {
+      "pageTransition": {
+        "duration": "300ms",
+        "easing": "ease-out"
+      },
+      "elementAppear": {
+        "duration": "200ms",
+        "easing": "ease-out",
+        "transform": "translateY(8px) to translateY(0)"
+      },
+      "buttonPress": {
+        "duration": "100ms",
+        "transform": "scale(0.98)"
+      },
+      "tabSwitch": {
+        "duration": "200ms",
+        "easing": "ease-in-out"
+      },
+      "modalOpen": {
+        "duration": "250ms",
+        "easing": "ease-out",
+        "overlay": "fade-in",
+        "content": "scale-up"
+      },
+      "stagger": {
+        "baseDelay": "50ms",
+        "increment": "50ms"
+      }
+    }
+  },
+
+  "iconography": {
+    "style": "Describe icon style - e.g., 'Lucide icons, 1.5px stroke, rounded caps'",
+    "sizes": {
+      "xs": "12px",
+      "sm": "16px",
+      "md": "20px",
+      "lg": "24px",
+      "xl": "32px"
+    },
+    "navigation": {
+      "home": "home",
+      "search": "search",
+      "notifications": "bell",
+      "profile": "user",
+      "settings": "settings",
+      "menu": "menu"
+    },
+    "actions": {
+      "add": "plus",
+      "edit": "pencil",
+      "delete": "trash-2",
+      "save": "bookmark",
+      "share": "share",
+      "more": "more-vertical",
+      "close": "x",
+      "back": "arrow-left",
+      "forward": "arrow-right"
+    },
+    "status": {
+      "success": "check-circle",
+      "warning": "alert-triangle",
+      "error": "x-circle",
+      "info": "info"
+    }
+  },
+
+  "accessibility": {
+    "colorContrast": {
+      "requirement": "WCAG AA (4.5:1 for normal text, 3:1 for large text)",
+      "verified": [
+        "Primary text on background: X:1",
+        "Secondary text on background: X:1",
+        "Accent on white: X:1"
+      ]
+    },
+    "touchTargets": {
+      "minimum": "44x44px",
+      "recommended": "48x48px for primary actions"
+    },
+    "focusIndicators": {
+      "style": "2px solid accent.primary",
+      "offset": "2px"
+    },
+    "motionPreferences": {
+      "reducedMotion": "Respect prefers-reduced-motion, disable non-essential animations"
+    },
+    "screenReader": {
+      "landmarks": "Use semantic HTML landmarks",
+      "labels": "All interactive elements must have accessible labels"
+    }
+  },
+
+  "responsiveness": {
+    "breakpoints": {
+      "mobile": "0-639px",
+      "tablet": "640-1023px",
+      "desktop": "1024-1279px",
+      "wide": "1280px+"
+    },
+    "adaptations": {
+      "mobile": {
+        "containerPadding": "16px",
+        "columns": 1,
+        "navigationStyle": "bottom tab bar"
+      },
+      "tablet": {
+        "containerPadding": "24px",
+        "columns": 2,
+        "navigationStyle": "bottom tab bar or sidebar"
+      },
+      "desktop": {
+        "containerPadding": "32px",
+        "columns": 3,
+        "maxContentWidth": "1200px",
+        "navigationStyle": "sidebar or top nav"
+      },
+      "wide": {
+        "containerPadding": "48px",
+        "columns": 4,
+        "maxContentWidth": "1400px",
+        "navigationStyle": "sidebar"
+      }
+    }
+  },
+
+  "technicalNotes": {
+    "platform": "web|ios|android|cross-platform",
+    "framework": "react|vue|svelte|native|etc",
+    "safeAreas": {
+      "top": "0px (or platform-specific)",
+      "bottom": "0px (or platform-specific)"
+    },
+    "statusBar": {
+      "style": "dark-content|light-content"
+    },
+    "systemIntegration": [
+      "Technical requirement 1",
+      "Technical requirement 2",
+      "Technical requirement 3"
+    ]
+  }
+}

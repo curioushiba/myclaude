@@ -1,0 +1,14 @@
+##Workflow Prompt
+
+> Sequential workflow prompt with input, work, and output.
+
+Sections
+- Metadata
+- Workflow (required)
+- Instructions (secondary)
+- Variables (secondary)
+- Report (secondary)
+- Relevant Files
+- Codebase Structure
+
+
